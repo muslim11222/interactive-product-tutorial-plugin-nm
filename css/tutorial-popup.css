@@ -1,0 +1,53 @@
+#ipt-tutorial-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #fff;
+    border: 2px solid #333;
+    padding: 20px;
+    z-index: 9999;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    max-width: 320px;
+}
+
+
+#ipt-tutorial-box h3 {
+    margin-top: 0;
+}
+
+.ipt-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.ipt-buttons button {
+    padding: 5px 12px;
+    cursor: pointer;
+    border: 1px solid #333;
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.ipt-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#ipt-video-container {
+    position: relative;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    max-width: 90%;
+    max-height: 90%;
+}
